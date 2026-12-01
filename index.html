@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MovieFlix - Discover Movies</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            MOVIE<span>FLIX</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="search.html">Search</a>
+            <a href="categories.html">Categories</a>
+            <a href="favourites.html">My Favourites</a>
+        </nav>
+
+        <div class="nav-profile">
+            <span>🎬</span>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">WELCOME TO MOVIEFLIX</p>
+
+            <h1>Discover Your Next Favourite Movie</h1>
+
+            <p class="hero-description">
+                Explore thousands of movies, discover exciting stories,
+                and find your next favourite film.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="search.html" class="btn btn-primary">
+                    ▶ Explore Movies
+                </a>
+
+                <a href="categories.html" class="btn btn-secondary">
+                    Browse Categories
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section">
+
+        <h2>Find Your Favourite Movie</h2>
+
+        <form action="search.html" method="GET" class="search-form">
+
+            <input type="text" name="query" id="homepageSearchInput" placeholder="Search movies by name..." required>
+
+            <button type="submit">Search</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- POPULAR MOVIES SECTION -->
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <h2>Popular Movies</h2>
+            <a href="categories.html">Explore More →</a>
+        </div>
+
+        <div class="movie-container" id="popularMovies">
+
+            <p>Loading popular movies...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRENDING MOVIES SECTION -->
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <h2>Trending Movies</h2>
+            <a href="categories.html">Explore More →</a>
+        </div>
+
+        <div class="movie-container" id="trendingMovies">
+
+            <p>Loading trending movies...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOP RATED MOVIES SECTION -->
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <h2>Top Rated Movies</h2>
+        </div>
+
+        <div class="movie-container" id="topRatedMovies">
+
+            <p>Loading top rated movies...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>MOVIE<span>FLIX</span></h2>
+
+        <p>
+            Discover movies. Explore stories. Enjoy cinema.
+        </p>
+
+        <p class="copyright">
+            © 2026 MovieFlix. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

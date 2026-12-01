@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Categories</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            MOVIE<span>FLIX</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="search.html">Search</a>
+            <a href="categories.html" class="active">Categories</a>
+            <a href="favourites.html">My Favourites</a>
+        </nav>
+
+        <div class="nav-profile">
+            <span>🎬</span>
+        </div>
+
+    </header>
+
+
+    <!-- <nav class="navbar">
+        <div class="logo">MOVIE<span>FLIX</span></div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="favourites.html">My Favourites</a></li>
+        </ul>
+
+        <div class="nav-icon">🎬</div>
+    </nav> -->
+
+
+    <main class="categories-page">
+
+        <h1>Explore Movie Categories</h1>
+        <p>Select your favourite genre and discover movies.</p>
+
+        <div class="category-buttons">
+
+            <button class="category-btn" data-category="Action">Action</button>
+            <button class="category-btn" data-category="Comedy">Comedy</button>
+            <button class="category-btn" data-category="Horror">Horror</button>
+            <button class="category-btn" data-category="Romance">Romance</button>
+            <button class="category-btn" data-category="Thriller">Thriller</button>
+            <button class="category-btn" data-category="Sci-Fi">Sci-Fi</button>
+            <button class="category-btn" data-category="Adventure">Adventure</button>
+            <button class="category-btn" data-category="Animation">Animation</button>
+
+        </div>
+
+        <h2 id="categoryTitle">Choose a Category</h2>
+
+        <p id="categoryMessage"></p>
+
+        <div id="categoryMovies" class="movie-container"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MovieFlix. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/categories.js"></script>
+
+</body>
+
+</html>
